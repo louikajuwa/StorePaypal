@@ -4,7 +4,7 @@
     "description": "E-Commerce Store",
     "require": {
         "php": "^8.2",
-        "laravel/framework": "^11.0",
+        "laravel/framework": "^12.74",
         "inertiajs/inertia-laravel": "^1.0"
     },
     "require-dev": {
